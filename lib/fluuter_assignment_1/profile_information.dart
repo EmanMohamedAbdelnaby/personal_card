@@ -1,4 +1,4 @@
-import 'package:exam/custom_row_information.dart';
+import 'package:exam/fluuter_assignment_1/custom_row_information.dart';
 import 'package:flutter/material.dart';
 
 class ProfileInfoSection extends StatelessWidget {
@@ -23,7 +23,7 @@ class ProfileInfoSection extends StatelessWidget {
           const SizedBox(height: 8),
 
          const CustomInfoRow(icon: Icons.person_outline,text: 'Name: Eman Mohamed'),
-         const CustomInfoRow(icon:Icons.cake_outlined,text: 'Age: 25'),
+         const CustomInfoRow(icon:Icons.cake_outlined,text: 'Age: 22'),
          const CustomInfoRow(icon:Icons.school_outlined,text: 'Graduated: Yes'),
          const CustomInfoRow(icon:Icons.home_outlined,text: 'Address: Cairo, Egypt'),
 

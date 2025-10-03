@@ -1,20 +1,23 @@
-import 'package:exam/personal_profile_card.dart';
+import 'package:exam/Screen/Edit_profile_screen.dart';
 import 'package:flutter/material.dart';
 
+
+
 void main() {
-  runApp(const MyApp());
+  runApp(const PersonalInfoApp());
 }
 
-class MyApp extends StatelessWidget {
-  const MyApp({super.key});
+class PersonalInfoApp extends StatelessWidget {
+  const PersonalInfoApp({super.key});
 
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
+      debugShowCheckedModeBanner: false,
       title: 'Flutter Demo',
       theme: ThemeData(
       ),
-      home: const PersonalProfileCard(),
+      home: const EditProfileScreen(),
     );
   }
 }

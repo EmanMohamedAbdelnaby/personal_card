@@ -1,0 +1,15 @@
+import 'package:flutter/material.dart';
+
+ class ItemsModel {
+  final IconData iconLeading;
+  final IconData iconTrailing;
+  final String text;
+
+  ItemsModel({
+    required this.iconLeading,
+    required this.iconTrailing,
+    required this.text,
+  });
+
+ 
+}
